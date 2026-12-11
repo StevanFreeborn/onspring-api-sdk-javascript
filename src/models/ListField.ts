@@ -24,7 +24,7 @@ export class ListField extends Field {
   public values: ListValue[];
 
   /**
-   * @constructor - Creates a new ListField.
+   * Creates a new ListField.
    * @param {number} id - The id of the list field.
    * @param {number} appId - The id of the app the list field belongs to.
    * @param {string} name - The name of the list field.

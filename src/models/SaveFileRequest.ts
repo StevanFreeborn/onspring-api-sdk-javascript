@@ -41,7 +41,7 @@ export class SaveFileRequest {
   public fileStream: Readable;
 
   /**
-   * @constructor - Creates a new SaveFileRequest.
+   * Creates a new SaveFileRequest.
    * @param {number} recordId - The id of the record that the file will be saved to.
    * @param {number} fieldId - The id of the field that the file will be saved to.
    * @param {string} notes - The notes for the file.
@@ -70,7 +70,7 @@ export class SaveFileRequest {
   }
 
   /**
-   * @method AsFormData - Converts the SaveFileRequest to a FormData object.
+   * Converts the SaveFileRequest to a FormData object.
    * @returns {FormData} - The SaveFileRequest as a FormData object.
    */
   public asFormData(): FormData {

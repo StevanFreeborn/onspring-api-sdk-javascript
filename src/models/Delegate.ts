@@ -30,7 +30,7 @@ export class Delegate {
   public delegationCompletedDateTime: Date | null;
 
   /**
-   * @constructor - Creates a new instance of Delegate.
+   * Creates a new instance of Delegate.
    * @param {DelegateType} delegateType - The type of delegate.
    * @param {string | null} name - The name of the delegate.
    * @param {string} emailAddress - The email address of the delegate.

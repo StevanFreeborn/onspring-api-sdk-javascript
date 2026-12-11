@@ -28,7 +28,7 @@ export class ListItemRequest {
   public color: string | null;
 
   /**
-   * @constructor - Creates a new instance of the ListItemRequest class.
+   * Creates a new instance of the ListItemRequest class.
    * @param {number} listId - The id for the list that the item belongs to.
    * @param {string | null} id - The id for the list item.
    * @param {string} name - The name of the list item.

@@ -7,7 +7,7 @@ import { RecordValue } from './RecordValue.js';
  */
 export class AttachmentListRecordValue extends RecordValue<Attachment[]> {
   /**
-   * @constructor - Creates a new instance of AttachmentListRecordValue.
+   * Creates a new instance of AttachmentListRecordValue.
    * @param {number} fieldId - The id of the field.
    * @param {Attachment[]} value - The value of the field.
    * @returns {AttachmentListRecordValue} - A new instance of AttachmentListRecordValue.

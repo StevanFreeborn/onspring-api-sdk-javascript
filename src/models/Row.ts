@@ -13,7 +13,7 @@ export class Row {
   public cells: any[];
 
   /**
-   * @constructor - Creates a new instance of Row.
+   * Creates a new instance of Row.
    * @param {number} recordId - The id of the record that the row represents.
    * @param {any[]} cells - The cells in the row.
    * @returns {Row} - A new instance of Row.

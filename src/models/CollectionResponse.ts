@@ -13,7 +13,7 @@ export class CollectionResponse<T> {
   public items: T[];
 
   /**
-   * @constructor - Creates a new instance of the CollectionResponse class.
+   * Creates a new instance of the CollectionResponse class.
    * @param {number} count - The total count of items in the collection.
    * @param {T} items - The items in the collection.
    * @returns {CollectionResponse<T>} - A new instance of the CollectionResponse.

@@ -8,7 +8,7 @@ import { ApiResponse } from './ApiResponse.js';
  */
 export class ApiResponseFactory {
   /**
-   * @method getApiResponse - Creates an ApiResponse object from an AxiosResponse object
+   * Creates an ApiResponse object from an AxiosResponse object
    * @param {AxiosResponse} response - The AxiosResponse object that will be used to create the ApiResponse object
    * @returns {Promise<ApiResponse<T>>} - A promise that resolves to an ApiResponse object
    */
@@ -25,7 +25,7 @@ export class ApiResponseFactory {
   }
 
   /**
-   * @method TryToGetMessage - Attempts to get the message from the response data
+   * Attempts to get the message from the response data
    * @param {AxiosResponse} response - The AxiosResponse object that will be used to get the message
    * @returns {Promise<string>} - A promise that resolves to the message
    */
@@ -60,7 +60,7 @@ export class ApiResponseFactory {
   }
 
   /**
-   * @method getStreamDataAsString - Gets the data from a stream as a string
+   * Gets the data from a stream as a string
    * @param {Readable} stream - The stream that will be used to get the data
    * @returns {Promise<string>} - A promise that resolves to the data from the stream as a string
    */
@@ -77,7 +77,7 @@ export class ApiResponseFactory {
   }
 
   /**
-   * @method isSuccessStatusCode - Determines if the specified status code is a success status code
+   * Determines if the specified status code is a success status code
    * @param {number} statusCode - The status code that will be used to determine if it is a success status code
    * @returns {boolean} - A boolean indicating if the specified status code is a success status code
    */

@@ -6,7 +6,7 @@ import { type Record } from './Record.js';
  */
 export class GetPagedRecordsResponse extends PagedResponse<Record> {
   /**
-   * @constructor - Creates a new instance of the GetPagedRecordsResponse class.
+   * Creates a new instance of the GetPagedRecordsResponse class.
    * @param {Record[]} items - The items in the collection.
    * @param {number} pageNumber - The page number of the response.
    * @param {number} pageSize - The page size of the response.

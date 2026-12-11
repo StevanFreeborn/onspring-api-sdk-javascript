@@ -28,7 +28,7 @@ export class ListValue {
   public color: string;
 
   /**
-   * @constructor - Creates a new ListValue.
+   * Creates a new ListValue.
    * @param {string} id - The id of the list value.
    * @param {string} name - The name of the list value.
    * @param {number} sortOrder - The sort order of the list value.

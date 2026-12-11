@@ -6,7 +6,7 @@ import { type Report } from './Report.js';
  */
 export class GetPagedReportsResponse extends PagedResponse<Report> {
   /**
-   * @constructor - Creates a new instance of the GetPagedReportsResponse class.
+   * Creates a new instance of the GetPagedReportsResponse class.
    * @param {Report[]} items - The list of reports.
    * @param {number} pageNumber - The page number.
    * @param {number} pageSize - The page size.

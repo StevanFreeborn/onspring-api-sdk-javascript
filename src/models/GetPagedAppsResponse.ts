@@ -6,7 +6,7 @@ import { PagedResponse } from './PagedResponse.js';
  */
 export class GetPagedAppsResponse extends PagedResponse<App> {
   /**
-   * @constructor - Creates a new instance of the GetPagedAppsResponse class.
+   * Creates a new instance of the GetPagedAppsResponse class.
    * @param {App[]} items - The items in the collection.
    * @param {number} pageNumber - The page number of the response.
    * @param {number} pageSize - The page size of the response.

@@ -42,7 +42,7 @@ export class OnspringClient {
   private readonly _client: AxiosInstance;
 
   /**
-   * @constructor - Creates a new instance of the OnspringClient class.
+   * Creates a new instance of the OnspringClient class.
    * @param {string} baseUrl - The base url that will be used to make requests to the Onspring API.
    * @param {string} apiKey - The api key that will be used to authorize requests made by this client.
    * @throws {Error} - Thrown when the baseUrl is not a valid url.
@@ -82,7 +82,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method canConnect - Determines if the client can connect to the Onspring API.
+   * Determines if the client can connect to the Onspring API.
    * @returns {Promise<boolean>} - A promise that resolves to a boolean indicating if the client can connect to the Onspring API.
    */
   public async canConnect(): Promise<boolean> {
@@ -93,7 +93,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method getApps - Gets a paged list of apps.
+   * Gets a paged list of apps.
    * @param {PagingRequest} pagingRequest - The paging request that will be used to get the apps.
    * @returns {Promise<ApiResponse<GetPagedAppsResponse>>} - A promise that resolves to an ApiResponse of type GetPagedAppsResponse.
    */
@@ -112,7 +112,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method getAppById - Gets an app by its id.
+   * Gets an app by its id.
    * @param {number} appId - The id of the app to get.
    * @returns {Promise<ApiResponse<App>>} - A promise that resolves to an ApiResponse of type App.
    */
@@ -129,7 +129,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method getAppsByIds - Gets a list of apps by their ids.
+   * Gets a list of apps by their ids.
    * @param {number[]} appIds - The ids of the apps to get.
    * @returns {Promise<ApiResponse<CollectionResponse<App>>>} - A promise that resolves to an ApiResponse of type CollectionResponse<App>.
    */
@@ -148,7 +148,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method getFieldById - Gets a field by its id.
+   * Gets a field by its id.
    * @param {number} fieldId - The id of the field to get.
    * @returns {Promise<ApiResponse<Field>>} - A promise that resolves to an ApiResponse of type Field.
    */
@@ -164,7 +164,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method getFieldsByIds - Gets a list of fields by their ids.
+   * Gets a list of fields by their ids.
    * @param {number[]} fieldIds - The ids of the fields to get.
    * @returns {Promise<ApiResponse<CollectionResponse<Field>>>} - A promise that resolves to an ApiResponse of type CollectionResponse<Field>.
    */
@@ -183,7 +183,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method getFieldsByAppId - Gets a paged list of fields by an app id.
+   * Gets a paged list of fields by an app id.
    * @param {number} appId - The id of the app to get the fields for.
    * @param {PagingRequest} pagingRequest - The paging request that will be used to get the fields.
    * @returns {Promise<ApiResponse<GetPagedFieldsResponse>>} - A promise that resolves to an ApiResponse of type GetPagedFieldsResponse.
@@ -204,7 +204,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method getFileInfoById - Gets a file's information by its id.
+   * Gets a file's information by its id.
    * @param {number} recordId - The id of the record that the file is attached to.
    * @param {number} fieldId - The id of the field that the file is attached to.
    * @param {number} fileId - The id of the file to get the information for.
@@ -231,7 +231,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method getFileById - Gets a file by its id.
+   * Gets a file by its id.
    * @param {number} recordId - The id of the record that the file is attached to.
    * @param {number} fieldId - The id of the field that the file is attached to.
    * @param {number} fileId - The id of the file to get.
@@ -262,7 +262,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method saveFile - Saves a file to a record in Onspring.
+   * Saves a file to a record in Onspring.
    * @param {SaveFileRequest} request - The request that will be used to save the file.
    * @returns {Promise<ApiResponse<CreatedWithIdResponse<number>>>} - A promise that resolves to an ApiResponse of type CreatedWithIdResponse.
    */
@@ -283,7 +283,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method deleteFileById - Deletes a file by its id.
+   * Deletes a file by its id.
    * @param {number} recordId - The id of the record that the file is held on.
    * @param {number} fieldId - The id of the field that the file is held in.
    * @param {number} fileId - The id of the file to delete.
@@ -305,7 +305,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method addOrUpdateListItem - Adds or updates a list item depending on if an id is provided or not.
+   * Adds or updates a list item depending on if an id is provided or not.
    * @param {ListItemRequest} listItemRequest - The request that will be used to add or update the list item.
    * @returns {Promise<ApiResponse<ListItemResponse>>} - A promise that resolves to an ApiResponse of type ListItemResponse.
    */
@@ -326,7 +326,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method deleteListItemById - Deletes a list item by its id.
+   * Deletes a list item by its id.
    * @param {number} listId - The id of the list that the list item belongs to.
    * @param {string} itemId - The id of the list item to delete.
    * @returns {Promise<ApiResponse<any>>} - A promise that resolves to an ApiResponse of type any.
@@ -341,7 +341,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method getRecordsByAppId - Gets records by an app id.
+   * Gets records by an app id.
    * @param {GetRecordsByAppIdRequest} request - The request that will be used to get the records.
    * @returns {Promise<ApiResponse<GetPagedRecordsResponse>>} - A promise that resolves to an ApiResponse of type GetPagedRecordsResponse.
    */
@@ -365,7 +365,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method getRecordById - Gets a record by its id.
+   * Gets a record by its id.
    * @param {GetRecordRequest} request - The request that will be used to get the record.
    * @returns {Promise<ApiResponse<Record>>} - A promise that resolves to an ApiResponse of type Record.
    */
@@ -385,7 +385,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method getRecordsByIds - Gets records by their ids.
+   * Gets records by their ids.
    * @param {GetRecordsRequest} request - The request that will be used to get the records.
    * @returns {Promise<ApiResponse<CollectionResponse<Record>>>} - A promise that resolves to an ApiResponse of type CollectionResponse of type Record.
    */
@@ -403,7 +403,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method getRecordsByQuery - Gets records by a query.
+   * Gets records by a query.
    * @param {GetRecordsByQueryRequest} request - The request that will be used to query for records.
    * @returns {Promise<ApiResponse<GetPagedRecordsResponse>>} - A promise that resolves to an ApiResponse of type GetPagedRecordsResponse.
    */
@@ -424,7 +424,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method saveRecord - Saves a record.
+   * Saves a record.
    * @param {Record | SaveRecordRequest} request - The record or request that will be used to save the record.
    * @returns {Promise<ApiResponse<SaveRecordResponse>>} - A promise that resolves to an ApiResponse of type SaveRecordResponse.
    */
@@ -447,7 +447,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method deleteRecordById - Deletes a record by its id.
+   * Deletes a record by its id.
    * @param {number} appId - The id of the app that the record belongs to.
    * @param {number} recordId - The id of the record to delete.
    * @returns {Promise<ApiResponse<any>>} - A promise that resolves to an ApiResponse of type any.
@@ -465,7 +465,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method deleteRecordsByIds - Deletes records by their ids.
+   * Deletes records by their ids.
    * @param {number} appId - The id of the app that the records belong to.
    * @param {number[]} recordIds - The ids of the records to delete.
    * @returns {Promise<ApiResponse<any>>} - A promise that resolves to an ApiResponse of type any.
@@ -483,7 +483,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method getReportsByAppId - Gets a paged list of reports by the app id.
+   * Gets a paged list of reports by the app id.
    * @param {number} appId - The id of the app to get the reports for.
    * @param {PagingRequest} pagingRequest - The paging request that will be used to get the reports.
    * @returns {Promise<ApiResponse<GetPagedReportsResponse>>} - A promise that resolves to an ApiResponse of type GetPagedReportsResponse.
@@ -504,7 +504,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method getReportById - Gets a report by its id.
+   * Gets a report by its id.
    * @param {number} reportId - The id of the report to get.
    * @param {DataFormat} apiDataFormat - The data format that the report data will be returned in.
    * @param {ReportDataType} dataType - The type of data that will be returned.
@@ -531,7 +531,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method get - Makes a GET request to the specified endpoint.
+   * Makes a GET request to the specified endpoint.
    * @param {string} endpoint - The endpoint that will be used to make the request.
    * @param {AxiosRequestConfig} config - The configuration that will be used to make the request.
    * @returns {Promise<ApiResponse<T>>} - A promise that resolves to an ApiResponse of type T.
@@ -546,7 +546,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method post - Makes a POST request to the specified endpoint.
+   * Makes a POST request to the specified endpoint.
    * @param {string} endpoint - The endpoint that will be used to make the request.
    * @param {any} data - The data that will be sent with the request.
    * @param {AxiosRequestConfig} config - The configuration that will be used to make the request.
@@ -563,7 +563,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method put - Makes a PUT request to the specified endpoint.
+   * Makes a PUT request to the specified endpoint.
    * @param {string} endpoint - The endpoint that will be used to make the request.
    * @param {any} data - The data that will be sent with the request.
    * @param {AxiosRequestConfig} config - The configuration that will be used to make the request.
@@ -580,7 +580,7 @@ export class OnspringClient {
   }
 
   /**
-   * @method delete - Makes a DELETE request to the specified endpoint.
+   * Makes a DELETE request to the specified endpoint.
    * @param {string} endpoint - The endpoint that will be used to make the request.
    * @param {AxiosRequestConfig} config - The configuration that will be used to make the request.
    * @returns {Promise<ApiResponse<T>>} - A promise that resolves to an ApiResponse of type T.

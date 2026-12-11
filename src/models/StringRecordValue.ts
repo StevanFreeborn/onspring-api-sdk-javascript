@@ -6,7 +6,7 @@ import { RecordValue } from './RecordValue.js';
  */
 export class StringRecordValue extends RecordValue<string> {
   /**
-   * @constructor - Creates a new instance of StringRecordValue.
+   * Creates a new instance of StringRecordValue.
    * @param {number} fieldId - The id of the field.
    * @param {string} value - The value of the field.
    * @returns {StringRecordValue} - A new instance of StringRecordValue.

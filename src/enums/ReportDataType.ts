@@ -3,12 +3,12 @@
  */
 export enum ReportDataType {
   /**
-   * @constant ReportData - Report data
+   * Report data
    * @type {string}
    */
   ReportData = 'ReportData',
   /**
-   * @constant ChartData - Chart data
+   * Chart data
    * @type {string}
    */
   ChartData = 'ChartData',

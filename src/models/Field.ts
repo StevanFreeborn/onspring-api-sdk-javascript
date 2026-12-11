@@ -41,7 +41,7 @@ export class Field {
   public isUnique: boolean;
 
   /**
-   * @constructor - Creates a new Field.
+   * Creates a new Field.
    * @param {number} id - The id of the Field.
    * @param {number} appId - The id of the App that the Field belongs to.
    * @param {string} name - The name of the Field.

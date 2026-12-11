@@ -6,7 +6,7 @@ import { RecordValue } from './RecordValue.js';
  */
 export class DateRecordValue extends RecordValue<Date> {
   /**
-   * @constructor - Creates a new instance of DateRecordValue.
+   * Creates a new instance of DateRecordValue.
    * @param {number} fieldId - The id of the field.
    * @param {Date} value - The value of the field.
    * @returns {DateRecordValue} - A new instance of DateRecordValue.

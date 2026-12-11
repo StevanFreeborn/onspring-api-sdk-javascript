@@ -25,7 +25,7 @@ export class Attachment {
   public storageLocation: FileStorageSite;
 
   /**
-   * @constructor - Creates a new instance of Attachment.
+   * Creates a new instance of Attachment.
    * @param {number} fileId - The id of the file.
    * @param {string} fileName - The name of the file.
    * @param {string | null} notes - The notes associated with the file.

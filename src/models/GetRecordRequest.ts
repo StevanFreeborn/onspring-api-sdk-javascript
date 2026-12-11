@@ -25,7 +25,7 @@ export class GetRecordRequest {
   public dataFormat: DataFormat;
 
   /**
-   * @constructor - Creates a new instance of GetRecordRequest.
+   * Creates a new instance of GetRecordRequest.
    * @param {number} appId - The id of the app that the record belongs to.
    * @param {number} recordId - The id of the record.
    * @param {number[]} fieldIds - The ids of the fields to include in the response.

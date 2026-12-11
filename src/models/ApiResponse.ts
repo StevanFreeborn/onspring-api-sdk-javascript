@@ -72,7 +72,7 @@ export class ApiResponse<T> {
   public data: T | null;
 
   /**
-   * @constructor - Creates a new instance of the ApiResponse class.
+   * Creates a new instance of the ApiResponse class.
    * @param {number} statusCode - The status code of the response.
    * @param {string} message - The message of the response.
    * @param {T | null} data - The data of the response.
@@ -86,7 +86,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asGetPagedAppsResponseType - Converts the ApiResponse to an ApiResponse<GetPagedAppsResponse>.
+   * Converts the ApiResponse to an ApiResponse<GetPagedAppsResponse>.
    * @returns {ApiResponse<GetPagedAppsResponse>} - An ApiResponse<GetPagedAppsResponse>.
    */
   public asGetPagedAppsResponseType(): ApiResponse<GetPagedAppsResponse> {
@@ -112,7 +112,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asAppType - Converts the ApiResponse to an ApiResponse<App>.
+   * Converts the ApiResponse to an ApiResponse<App>.
    * @returns {ApiResponse<App>} - An ApiResponse<App>.
    */
   public asAppType(): ApiResponse<App> {
@@ -132,7 +132,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asAppCollectionType - Converts the ApiResponse to an ApiResponse<CollectionResponse<App>>.
+   * Converts the ApiResponse to an ApiResponse<CollectionResponse<App>>.
    * @returns {ApiResponse<CollectionResponse<App>>} - An ApiResponse<CollectionResponse<App>>.
    */
   public asAppCollectionType(): ApiResponse<CollectionResponse<App>> {
@@ -155,7 +155,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asFieldType - Converts the ApiResponse to an ApiResponse<Field>.
+   * Converts the ApiResponse to an ApiResponse<Field>.
    * @returns {ApiResponse<Field>} - An ApiResponse<Field>.
    */
   public asFieldType(): ApiResponse<Field> {
@@ -170,7 +170,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asFieldCollectionType - Converts the ApiResponse to an ApiResponse<CollectionResponse<Field>>.
+   * Converts the ApiResponse to an ApiResponse<CollectionResponse<Field>>.
    * @returns {ApiResponse<CollectionResponse<Field>>} - An ApiResponse<CollectionResponse<Field>>.
    */
   public asFieldCollectionType(): ApiResponse<CollectionResponse<Field>> {
@@ -193,7 +193,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asGetPagedFieldsResponseType - Converts the ApiResponse to an ApiResponse<GetPagedFieldsResponse>.
+   * Converts the ApiResponse to an ApiResponse<GetPagedFieldsResponse>.
    * @returns {ApiResponse<GetPagedFieldsResponse>} - An ApiResponse<GetPagedFieldsResponse>.
    */
   public asGetPagedFieldsResponseType(): ApiResponse<GetPagedFieldsResponse> {
@@ -219,7 +219,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asCreatedWithIdResponseType - Converts the ApiResponse to an ApiResponse<CreatedWithIdResponse<T>>.
+   * Converts the ApiResponse to an ApiResponse<CreatedWithIdResponse<T>>.
    * @returns {ApiResponse<CreatedWithIdResponse<T>>} - An ApiResponse<CreatedWithIdResponse<T>>.
    */
   public asCreatedWithIdResponseType<T>(): ApiResponse<
@@ -239,7 +239,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asFileInfoType - Converts the ApiResponse to an ApiResponse<FileInfo>.
+   * Converts the ApiResponse to an ApiResponse<FileInfo>.
    * @returns {ApiResponse<FileInfo>} - An ApiResponse<FileInfo>.
    */
   public asFileInfoType(): ApiResponse<FileInfo> {
@@ -264,7 +264,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asFileType - Converts the ApiResponse to an ApiResponse<File>.
+   * Converts the ApiResponse to an ApiResponse<File>.
    * @returns {ApiResponse<File>} - An ApiResponse<File>.
    */
   public asFileType(response: AxiosResponse): ApiResponse<File> {
@@ -300,7 +300,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asListItemResponseType - Converts the ApiResponse to an ApiResponse<ListItemResponse>.
+   * Converts the ApiResponse to an ApiResponse<ListItemResponse>.
    * @returns {ApiResponse<ListItemResponse>} - An ApiResponse<ListItemResponse>.
    */
   public asListItemResponseType(): ApiResponse<ListItemResponse> {
@@ -316,7 +316,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asGetPagedReportsResponseType - Converts the ApiResponse to an ApiResponse<GetPagedReportsResponse>.
+   * Converts the ApiResponse to an ApiResponse<GetPagedReportsResponse>.
    * @returns {ApiResponse<GetPagedReportsResponse>} - An ApiResponse<GetPagedReportsResponse>.
    */
   public asGetPagedReportsResponseType(): ApiResponse<GetPagedReportsResponse> {
@@ -342,7 +342,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asReportDataType - Converts the ApiResponse to an ApiResponse<ReportData>.
+   * Converts the ApiResponse to an ApiResponse<ReportData>.
    * @returns {ApiResponse<ReportData>} - An ApiResponse<ReportData>.
    */
   asReportDataType(): ApiResponse<ReportData> {
@@ -362,7 +362,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asGetPagedRecordsResponseType - Converts the ApiResponse to an ApiResponse<GetPagedRecordsResponse>.
+   * Converts the ApiResponse to an ApiResponse<GetPagedRecordsResponse>.
    * @returns {ApiResponse<GetPagedRecordsResponse>} - An ApiResponse<GetPagedRecordsResponse>.
    */
   public asGetPagedRecordsResponseType(): ApiResponse<GetPagedRecordsResponse> {
@@ -392,7 +392,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asRecordType - Converts the ApiResponse to an ApiResponse<Record>.
+   * Converts the ApiResponse to an ApiResponse<Record>.
    * @returns {ApiResponse<Record>} - An ApiResponse<Record>.
    */
   public asRecordType(): ApiResponse<Record> {
@@ -417,7 +417,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asRecordCollectionType - Converts the ApiResponse to an ApiResponse<CollectionResponse<Record>>.
+   * Converts the ApiResponse to an ApiResponse<CollectionResponse<Record>>.
    * @returns {ApiResponse<CollectionResponse<Record>>} - An ApiResponse<CollectionResponse<Record>>.
    */
   public asRecordCollectionType(): ApiResponse<CollectionResponse<Record>> {
@@ -444,7 +444,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method asSaveRecordResponseType - Converts the ApiResponse to an ApiResponse<SaveRecordResponse>.
+   * Converts the ApiResponse to an ApiResponse<SaveRecordResponse>.
    * @returns {ApiResponse<SaveRecordResponse>} - An ApiResponse<SaveRecordResponse>.
    */
   public asSaveRecordResponseType(): ApiResponse<SaveRecordResponse> {
@@ -461,7 +461,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method getRecordValueByType - Gets the RecordValue by by type.
+   * Gets the RecordValue by by type.
    * @param {RecordValue} recordValueItem - The record value item.
    * @returns {RecordValue} - The RecordValue.
    */
@@ -572,7 +572,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method getFieldByType - Converts the field item to the appropriate field object based upon the field item's type.
+   * Converts the field item to the appropriate field object based upon the field item's type.
    * @param {any} fieldItem - The field item to convert.
    * @returns {Field} - The converted field object.
    * @throws {Error} - If the field item's type is unknown.
@@ -654,7 +654,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method convertToDelegate - Converts the delegate item to a Delegate object.
+   * Converts the delegate item to a Delegate object.
    * @param {any} delegateItem - The delegate item to convert.
    * @returns {Delegate} - The converted Delegate object.
    */
@@ -692,7 +692,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method convertToScoringGroup - Converts the scoring group item to the appropriate scoring group object.
+   * Converts the scoring group item to the appropriate scoring group object.
    * @param {any} scoringGroupItem - The scoring group item to convert.
    * @returns {ScoringGroup} - The converted scoring group object.
    */
@@ -706,7 +706,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method convertToAttachment - Converts the attachment item to the appropriate attachment object.
+   * Converts the attachment item to the appropriate attachment object.
    * @param {any} attachmentItem - The attachment item to convert.
    * @returns {Attachment} - The converted attachment object.
    */
@@ -738,7 +738,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method convertToTimeSpanData - Converts the time span item to the appropriate time span data object.
+   * Converts the time span item to the appropriate time span data object.
    * @param {any} timeSpanItem - The time span item to convert.
    * @returns {TimeSpanData} - The converted time span data object.
    */
@@ -794,7 +794,7 @@ export class ApiResponse<T> {
   }
 
   /**
-   * @method getListValues - Converts the field items list values to a ListValue[].
+   * Converts the field items list values to a ListValue[].
    * @param fieldItem - The field item whose values should be converted.
    * @returns {ListValue[]} - The converted list values.
    */

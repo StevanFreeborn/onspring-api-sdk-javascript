@@ -25,7 +25,7 @@ export class TimeSpanData {
   public endByDate: Date | null;
 
   /**
-   * @constructor - Creates a new instance of TimeSpanData.
+   * Creates a new instance of TimeSpanData.
    * @param {number} quantity - The quantity of the time span.
    * @param {TimeSpanIncrement} increment - The increment of the time span.
    * @param {TimeSpanRecurrenceType | null} recurrence - The recurrence of the time span.

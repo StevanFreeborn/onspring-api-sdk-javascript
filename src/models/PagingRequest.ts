@@ -15,7 +15,7 @@ export class PagingRequest {
   public pageSize: number;
 
   /**
-   * @constructor - Creates a new instance of the PagingRequest class.
+   * Creates a new instance of the PagingRequest class.
    * @param {number} pageNumber - The page number of the request. Must be greater than 0.
    * @param {number} pageSize - The page size of the request. Must be greater than 0 and less than 1001.
    * @returns {PagingRequest} - A new instance of the PagingRequest class.

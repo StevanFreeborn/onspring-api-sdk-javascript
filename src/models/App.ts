@@ -18,7 +18,7 @@ export class App {
   public name: string;
 
   /**
-   * @constructor - Creates a new instance of the App class.
+   * Creates a new instance of the App class.
    * @param {string} href - The URL to the app
    * @param {number} id - The id of the app
    * @param {string} name - The name of the app

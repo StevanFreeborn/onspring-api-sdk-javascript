@@ -7,7 +7,7 @@ import { type ScoringGroup } from './ScoringGroup.js';
  */
 export class ScoringGroupListRecordValue extends RecordValue<ScoringGroup[]> {
   /**
-   * @constructor - Creates a new instance of ScoringGroupListRecordValue.
+   * Creates a new instance of ScoringGroupListRecordValue.
    * @param {number} fieldId - The id of the field.
    * @param {ScoringGroup[]} value - The value of the field.
    * @returns {ScoringGroupListRecordValue} - A new instance of ScoringGroupListRecordValue.
