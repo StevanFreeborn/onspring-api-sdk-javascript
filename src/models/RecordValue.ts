@@ -28,7 +28,7 @@ export class RecordValue<T> {
   public value: T;
 
   /**
-   * @constructor - Creates a new instance of RecordValue.
+   * Creates a new instance of RecordValue.
    * @param {RecordValueType} type - The type of the record value.
    * @param {number} fieldId - The id of the field.
    * @param {any} value - The value of the field.
@@ -41,7 +41,7 @@ export class RecordValue<T> {
   }
 
   /**
-   * @method asString - Gets the value as a string.
+   * Gets the value as a string.
    * @returns {string} - The value as a string.
    * @throws {Error} - If the value is not a string.
    */
@@ -51,7 +51,7 @@ export class RecordValue<T> {
   }
 
   /**
-   * @method asNumber - Gets the value as a number.
+   * Gets the value as a number.
    * @returns {number} - The value as a number.
    * @throws {Error} - If the value is not a number.
    */
@@ -61,7 +61,7 @@ export class RecordValue<T> {
   }
 
   /**
-   * @method asDate - Gets the value as a date.
+   * Gets the value as a date.
    * @returns {Date} - The value as a date.
    * @throws {Error} - If the value is not a date.
    */
@@ -71,7 +71,7 @@ export class RecordValue<T> {
   }
 
   /**
-   * @method asAttachmentArray - Gets the value as an array of attachments.
+   * Gets the value as an array of attachments.
    * @returns {Attachment[]} - The value as an array of attachments.
    * @throws {Error} - If the value is not an array of attachments.
    * @throws {Error} - If the storage location is not a valid FileStorageSite.
@@ -82,7 +82,7 @@ export class RecordValue<T> {
   }
 
   /**
-   * @method asNumberArray - Gets the value as an array of numbers.
+   * Gets the value as an array of numbers.
    * @returns {number[]} - The value as an array of numbers.
    * @throws {Error} - If the value is not an array of numbers.
    */
@@ -92,7 +92,7 @@ export class RecordValue<T> {
   }
 
   /**
-   * @method asStringArray - Gets the value as an array of strings.
+   * Gets the value as an array of strings.
    * @returns {string[]} - The value as an array of strings.
    * @throws {Error} - If the value is not an array of strings.
    */
@@ -102,7 +102,7 @@ export class RecordValue<T> {
   }
 
   /**
-   * @method asDelegateArray - Gets the value as an array of delegates.
+   * Gets the value as an array of delegates.
    * @returns {Delegate[]} - The value as an array of delegates.
    * @throws {Error} - If the value is not an array of delegates.
    */
@@ -112,7 +112,7 @@ export class RecordValue<T> {
   }
 
   /**
-   * @method asScoringGroupArray - Gets the value as an array of scoring groups.
+   * Gets the value as an array of scoring groups.
    * @returns {ScoringGroup[]} - The value as an array of scoring groups.
    * @throws {Error} - If the value is not an array of scoring groups.
    */
@@ -122,7 +122,7 @@ export class RecordValue<T> {
   }
 
   /**
-   * @method asTimeSpanData - Gets the value as a TimeSpanData object.
+   * Gets the value as a TimeSpanData object.
    * @returns {TimeSpanData} - The value as a TimeSpanData object.
    * @throws {Error} - If the value is not a TimeSpanData object.
    */
@@ -132,7 +132,7 @@ export class RecordValue<T> {
   }
 
   /**
-   * @method validateType - Validates the type of the field value.
+   * Validates the type of the field value.
    * @param {RecordValueType[]} expectedTypes - The expected types.
    * @throws {Error} - If the type is not valid.
    */

@@ -6,7 +6,7 @@ import { RecordValueType } from '../enums/RecordValueType.js';
  */
 export class DecimalRecordValue extends RecordValue<number> {
   /**
-   * @constructor - Creates a new instance of DecimalRecordValue
+   * Creates a new instance of DecimalRecordValue
    * @param {number} fieldId - The id of the field
    * @param {number} value - The value of the field
    * @returns {DecimalRecordValue} - A new instance of DecimalRecordValue

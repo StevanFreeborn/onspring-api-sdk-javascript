@@ -21,7 +21,7 @@ export class Record {
   public fieldData: Array<RecordValue<any>>;
 
   /**
-   * @constructor - Creates a new instance of Record.
+   * Creates a new instance of Record.
    * @param {number} appId - The id of the app that the record belongs to.
    * @param {number} recordId - The id of the record.
    * @param {RecordValue<any>[]} fieldData - The data for the fields in the record.
@@ -38,7 +38,7 @@ export class Record {
   }
 
   /**
-   * @method addValue - Adds a value to the record.
+   * Adds a value to the record.
    * @param {RecordValue<any>} fieldData - The value to add to the record.
    * @returns {void}
    */
@@ -47,7 +47,7 @@ export class Record {
   }
 
   /**
-   * @method addValues - Adds values to the record.
+   * Adds values to the record.
    * @param {Array<RecordValue<any>>} fieldData - The values to add to the record.
    * @returns {void}
    */
@@ -56,7 +56,7 @@ export class Record {
   }
 
   /**
-   * @method convertToSaveRecordRequest - Converts the record to a SaveRecordRequest.
+   * Converts the record to a SaveRecordRequest.
    * @returns {SaveRecordRequest} - A SaveRecordRequest.
    */
   public convertToSaveRecordRequest(): SaveRecordRequest {

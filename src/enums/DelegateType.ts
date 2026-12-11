@@ -3,13 +3,13 @@
  */
 export enum DelegateType {
   /**
-   * @constant External - The delegate is external.
+   * The delegate is external.
    * @type {string}
    */
   External = 'External',
 
   /**
-   * @constant Internal - The delegate is internal.
+   * The delegate is internal.
    * @type {string}
    */
   Internal = 'Internal',

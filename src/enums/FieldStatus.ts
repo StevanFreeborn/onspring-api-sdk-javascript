@@ -3,19 +3,19 @@
  */
 export enum FieldStatus {
   /**
-   * @constant Enabled - The field is enabled.
+   * The field is enabled.
    * @type {string}
    */
   Enabled = 'Enabled',
 
   /**
-   * @constant Disabled - The field is disabled.
+   * The field is disabled.
    * @type {string}
    */
   Disabled = 'Disabled',
 
   /**
-   * @constant Invalid - The field is invalid.
+   * The field is invalid.
    * @type {string}
    */
   Invalid = 'Invalid',

@@ -23,7 +23,7 @@ export class ScoringGroup {
   public maximumScore: number;
 
   /**
-   * @constructor - Creates a new instance of ScoringGroup.
+   * Creates a new instance of ScoringGroup.
    * @param {string} listValueId - The id of the list value.
    * @param {string} name - The name of the scoring group.
    * @param {number} score - The score of the scoring group.

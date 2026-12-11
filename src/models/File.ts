@@ -25,7 +25,7 @@ export class File {
   public contentLength: number;
 
   /**
-   * @constructor - Creates a new instance of File.
+   * Creates a new instance of File.
    * @param {Readable} stream - The stream of the file.
    * @param {string} fileName - The name of the file.
    * @param {string} contentType - The content type of the file.

@@ -10,7 +10,7 @@ export class SaveRecordResponse extends CreatedWithIdResponse<number> {
   public warnings: string[];
 
   /**
-   * @constructor - Creates a new instance of SaveRecordResponse.
+   * Creates a new instance of SaveRecordResponse.
    * @param {number} id - The id of the record.
    * @param {string[]} warnings - The warnings from saving the record.
    * @returns {SaveRecordResponse} - A new instance of SaveRecordResponse.s

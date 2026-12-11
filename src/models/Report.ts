@@ -23,7 +23,7 @@ export class Report {
   public description: string;
 
   /**
-   * @constructor - Creates a new instance of the Report class.
+   * Creates a new instance of the Report class.
    */
   constructor(appId: number, id: number, name: string, description: string) {
     this.appId = appId;

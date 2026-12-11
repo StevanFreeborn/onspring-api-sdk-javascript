@@ -15,7 +15,7 @@ export class ReportData {
   public rows: Row[];
 
   /**
-   * @constructor - Creates a new instance of ReportData.
+   * Creates a new instance of ReportData.
    * @param {string[]} columns - The columns in the report.
    * @param {Row[]} rows - The rows in the report.
    * @returns {ReportData} - A new instance of ReportData.

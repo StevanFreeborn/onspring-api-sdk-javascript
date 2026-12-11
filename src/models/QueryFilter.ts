@@ -20,7 +20,7 @@ export class QueryFilter {
   public value: string | number | Date | null;
 
   /**
-   * @constructor - Creates a new instance of the QueryFilter class.
+   * Creates a new instance of the QueryFilter class.
    * @param {number} fieldId - The id of the field to filter on.
    * @param {FilterOperators} operator - The operator for the filter.
    * @param {string | number | Date | null} value - The value for the filter.
@@ -46,7 +46,7 @@ export class QueryFilter {
   }
 
   /**
-   * @method toString - Converts the filter to a string.
+   * Converts the filter to a string.
    * @returns {string} - The filter as a string.
    */
   public toString(): string {

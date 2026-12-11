@@ -32,7 +32,7 @@ export class QueryRecordsRequest {
   pagingRequest: PagingRequest;
 
   /**
-   * @constructor - Creates a new instance of QueryRecordsRequest
+   * Creates a new instance of QueryRecordsRequest
    * @param {number} appId - The id of the app the records belong to.
    * @param {string | QueryFilter} filter - The filter to use to query for records.
    * @param {number[]} fieldIds - The ids of the fields to include in the response.

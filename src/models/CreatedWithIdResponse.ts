@@ -8,7 +8,7 @@ export class CreatedWithIdResponse<T> {
   public id: T;
 
   /**
-   * @constructor - Creates a new instance of the CreatedWithIdResponse class.
+   * Creates a new instance of the CreatedWithIdResponse class.
    * @param id - The id of the created object.
    * @returns {CreatedWithIdResponse<T>} - A new instance of the CreatedWithIdResponse class.
    */

@@ -7,7 +7,7 @@ import { RecordValue } from './RecordValue.js';
  */
 export class DelegateListRecordValue extends RecordValue<Delegate[]> {
   /**
-   * @constructor - Creates a new instance of DelegateListRecordValue.
+   * Creates a new instance of DelegateListRecordValue.
    * @param {number} fieldId - The id of the field.
    * @param {Delegate[]} value - The value of the field.
    * @returns {DelegateListRecordValue} - A new instance of DelegateListRecordValue.

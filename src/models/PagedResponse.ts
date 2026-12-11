@@ -28,7 +28,7 @@ export class PagedResponse<T> {
   public totalRecords: number;
 
   /**
-   * @constructor - Creates a new instance of the PagedResponse class.
+   * Creates a new instance of the PagedResponse class.
    * @param {T[]} items - The items in the collection.
    * @param {number} pageNumber - The page number of the response.
    * @param {number} pageSize - The page size of the response.

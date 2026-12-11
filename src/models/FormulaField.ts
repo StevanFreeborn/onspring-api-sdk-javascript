@@ -19,7 +19,7 @@ export class FormulaField extends Field {
   public values: ListValue[];
 
   /**
-   * @constructor - Creates a new FormulaField.
+   * Creates a new FormulaField.
    * @param {number} id - The id of the formula field.
    * @param {number} appId - The id of the app the formula field belongs to.
    * @param {string} name - The name of the formula field.

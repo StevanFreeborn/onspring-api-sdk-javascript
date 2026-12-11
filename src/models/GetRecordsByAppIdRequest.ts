@@ -26,7 +26,7 @@ export class GetRecordsByAppIdRequest {
   public pagingRequest: PagingRequest;
 
   /**
-   *@constructor - Creates a new instance of GetRecordsByAppIdRequest.
+   * Creates a new instance of GetRecordsByAppIdRequest.
    * @param {number} appId - The id of the app that the records belong to.
    * @param {number[]} fieldIds - The ids of the fields to include in the response.
    * @param {DataFormat} dataFormat - The format of the data in the response.

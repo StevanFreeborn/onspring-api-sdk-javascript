@@ -7,7 +7,7 @@ import { RecordValue } from './RecordValue.js';
  */
 export class FileListRecordValue extends RecordValue<File[]> {
   /**
-   * @constructor - Creates a new instance of FileListRecordValue.
+   * Creates a new instance of FileListRecordValue.
    * @param {number} fieldId - The id of the field.
    * @param {File[]} value - The value of the field.
    * @returns {FileListRecordValue} - A new instance of FileListRecordValue.

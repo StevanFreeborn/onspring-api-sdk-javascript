@@ -18,7 +18,7 @@ export class ReferenceField extends Field {
   public referencedAppId: number;
 
   /**
-   * @constructor - Creates a new ReferenceField.
+   * Creates a new ReferenceField.
    * @param {number} id - The id of the reference field.
    * @param {number} appId - The id of the app the reference field belongs to.
    * @param {string} name - The name of the reference field.
